@@ -1,12 +1,13 @@
+import argparse
 import json
-import time
 import threading
+import time
+from datetime import datetime
+
 import mido
 import numpy as np
 import sounddevice as sd
 import soundfile as sf
-from datetime import datetime
-import argparse
 
 MIDI_CONTROLS = {
     # Deck 1 (ch=0)
@@ -232,7 +233,7 @@ class SimpleCapture:
 
             if cc_entries:
                 print("# Paste into MIDI_CONTROLS:")
-                for ch, ctrl, val in sorted(cc_entries, key=lambda x: (x[1], x[0])):
+                for ch, ctrl, _val in sorted(cc_entries, key=lambda x: (x[1], x[0])):
                     existing = MIDI_CONTROLS.get((ch, ctrl))
                     if existing:
                         print(f"    ({ch}, {ctrl:3d}): {existing},  # ✓ already mapped")

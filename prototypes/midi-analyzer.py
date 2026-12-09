@@ -4,6 +4,7 @@ import json
 import sys
 from collections import defaultdict
 
+
 def load_capture(path):
     with open(path) as f:
         return json.load(f)
