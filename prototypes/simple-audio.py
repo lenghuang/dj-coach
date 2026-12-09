@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
+import time
+from datetime import datetime
+
 import numpy as np
 import sounddevice as sd
 import soundfile as sf
-from datetime import datetime
-import time
+
 
 class SimpleAudioRecorder:
     def __init__(self):

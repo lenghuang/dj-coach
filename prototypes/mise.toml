@@ -1,3 +1,13 @@
+[settings]
+lockfile = true
+
+[tools]
+uv = "latest"
+
+[bootstrap.packages]
+"brew:portaudio" = "latest"
+"brew-cask:blackhole-2ch" = "latest"
+
 [tasks.setup]
 description = "Install dependencies with uv"
 run = "uv sync --all-extras --prerelease=allow"
@@ -5,7 +15,6 @@ run = "uv sync --all-extras --prerelease=allow"
 [tasks.nuke]
 description = "Nuke dependencies"
 run = "rm -rf .venv uv.lock"
-
 
 [tasks.pretty]
 description = "Use ruff to lint and format code"
