@@ -19,3 +19,7 @@ run = "rm -rf .venv uv.lock"
 [tasks.pretty]
 description = "Use ruff to lint and format code"
 run = "uv run ruff check --fix . && uv run ruff format ."
+
+[tasks.notebook]
+description = "Launch JupyterLab in notebook/"
+run = "uv run jupyter lab --notebook-dir=notebook"

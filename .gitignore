@@ -1,16 +1,31 @@
-# uv
+# Python & uv
 .venv/
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+.ruff_cache/
 
-# Captures
-capture_*.wav
+# JupyterLab / IPython
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# mise & local secrets
+mise.local.toml
+.env
+
+# Captures & audio files
 capture_*.json
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.m4a
 
 # IDE
-.vscode/
+.vscode/*
+!.vscode/settings.json
 .idea/
 *.swp
 
-# mac
+# macOS
 .DS_Store
